@@ -9,3 +9,4 @@ namespace Acme.Center.Platform.Iam.Domain.Model.Queries;
  * </remarks>
  */
 public record GetUserByIdQuery(int Id);
+

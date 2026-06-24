@@ -92,16 +92,10 @@ builder.Services.AddLocalization(options => options.ResourcesPath = "Resources")
 
 // Explicitly register IStringLocalizer for ErrorMessages and Commons
 builder.Services.AddSingleton<IStringLocalizer<ErrorMessages>, StringLocalizer<ErrorMessages>>();
-builder.Services
-    .AddSingleton<IStringLocalizer<CommonMessages>,
-        StringLocalizer<CommonMessages>>(); // Corrected from Common to Commons
+builder.Services.AddSingleton<IStringLocalizer<CommonMessages>,StringLocalizer<CommonMessages>>(); // Corrected from Common to Commons
 builder.Services.AddSingleton<IStringLocalizer<IamMessages>, StringLocalizer<IamMessages>>(); // Added for IamMessages
-builder.Services
-    .AddSingleton<IStringLocalizer<ProfilesMessages>,
-        StringLocalizer<ProfilesMessages>>(); // Added for ProfilesMessages
-builder.Services
-    .AddSingleton<IStringLocalizer<PublishingMessages>,
-        StringLocalizer<PublishingMessages>>(); // Added for PublishingMessages
+builder.Services.AddSingleton<IStringLocalizer<ProfilesMessages>, StringLocalizer<ProfilesMessages>>(); // Added for ProfilesMessages
+builder.Services.AddSingleton<IStringLocalizer<PublishingMessages>, StringLocalizer<PublishingMessages>>(); // Added for PublishingMessages
 
 // Register the custom ProblemDetailsFactory
 builder.Services.AddSingleton<ProblemDetailsFactory>();
@@ -125,7 +119,7 @@ builder.Services.AddSwaggerGen(options =>
             License = new OpenApiLicense
             {
                 Name = "Apache 2.0",
-                Url = new Uri("https://www.apache.org/licenses/LICENSE-2.0.html")
+                Url = new Uri("https://www.apache.org/licen ses/LICENSE-2.0.html")
             }
         });
     options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
