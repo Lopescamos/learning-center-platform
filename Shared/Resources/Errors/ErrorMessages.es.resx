@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <data name="GenericError" xml:space="preserve">
+        <value>Ocurrió un error.</value>
+    </data>
+    <data name="OperationCancelled" xml:space="preserve">
+        <value>La operación fue cancelada.</value>
+    </data>
+
+    <data name="SubscriptionsError.PlanNotFound" xml:space="preserve">
+        <value>Plan no encontrado.</value>
+    </data>
+    <data name="SubscriptionsError.DuplicatePlanName" xml:space="preserve">
+        <value>Ya existe un plan con ese nombre.</value>
+    </data>
+    <data name="SubscriptionsError.InvalidMaxUsers" xml:space="preserve">
+        <value>MaxUsers debe ser mayor que cero.</value>
+    </data>
+    <data name="SubscriptionsError.InvalidIsDefault" xml:space="preserve">
+        <value>IsDefault debe ser 0 o 1.</value>
+    </data>
+    <data name="SubscriptionsError.DuplicateDefaultPlan" xml:space="preserve">
+        <value>Ya existe un plan por defecto.</value>
+    </data>
+    <data name="SubscriptionsError.InvalidMonetizationStrategy" xml:space="preserve">
+        <value>Id de estrategia de monetización inválido.</value>
+    </data>
+    <data name="SubscriptionsError.OperationCancelled" xml:space="preserve">
+        <value>La operación del plan fue cancelada.</value>
+    </data>
+    <data name="SubscriptionsError.DatabaseError" xml:space="preserve">
+        <value>Ocurrió un error de base de datos durante la operación del plan.</value>
+    </data>
+    <data name="SubscriptionsError.InternalServerError" xml:space="preserve">
+        <value>Ocurrió un error interno inesperado en Subscriptions.</value>
+    </data>
+
+    <data name="PlanNotFound" xml:space="preserve">
+        <value>Plan no encontrado.</value>
+    </data>
+    <data name="DuplicatePlanName" xml:space="preserve">
+        <value>Ya existe un plan con ese nombre.</value>
+    </data>
+    <data name="InvalidMaxUsers" xml:space="preserve">
+        <value>MaxUsers debe ser mayor que cero.</value>
+    </data>
+    <data name="InvalidIsDefault" xml:space="preserve">
+        <value>IsDefault debe ser 0 o 1.</value>
+    </data>
+    <data name="DuplicateDefaultPlan" xml:space="preserve">
+        <value>Ya existe un plan por defecto.</value>
+    </data>
+    <data name="InvalidMonetizationStrategy" xml:space="preserve">
+        <value>Id de estrategia de monetización inválido.</value>
+    </data>
+    <data name="DatabaseError" xml:space="preserve">
+        <value>Ocurrió un error de base de datos durante la operación del plan.</value>
+    </data>
+    <data name="InternalServerError" xml:space="preserve">
+        <value>Ocurrió un error interno inesperado.</value>
+    </data>
+</root>
