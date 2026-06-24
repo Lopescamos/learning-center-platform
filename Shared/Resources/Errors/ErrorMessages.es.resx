@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="GenericError" xml:space="preserve">
+    <value>Ocurrió un error.</value>
+  </data>
+  <data name="OperationCancelled" xml:space="preserve">
+    <value>La operación fue cancelada.</value>
+  </data>
+  <data name="BoundedContextError.AggregateNotFound" xml:space="preserve">
+    <value>Agregado no encontrado.</value>
+  </data>
+  <data name="BoundedContextError.DuplicateName" xml:space="preserve">
+    <value>Ya existe un agregado con ese nombre.</value>
+  </data>
+  <data name="BoundedContextError.DuplicateCombo" xml:space="preserve">
+    <value>Ya existe un agregado con esa combinación.</value>
+  </data>
+  <data name="BoundedContextError.InvalidQuantity" xml:space="preserve">
+    <value>La cantidad debe ser mayor que cero.</value>
+  </data>
+  <data name="BoundedContextError.InvalidFlag" xml:space="preserve">
+    <value>El indicador debe ser 0 o 1.</value>
+  </data>
+  <data name="BoundedContextError.InvalidCategory" xml:space="preserve">
+    <value>Valor de categoría inválido.</value>
+  </data>
+  <data name="BoundedContextError.SingleDefaultViolation" xml:space="preserve">
+    <value>Ya existe un agregado por defecto.</value>
+  </data>
+  <data name="BoundedContextError.LimitExceeded" xml:space="preserve">
+    <value>Se ha excedido el límite fijo.</value>
+  </data>
+  <data name="BoundedContextError.ActiveLimitExceeded" xml:space="preserve">
+    <value>Se alcanzó el número máximo de agregados activos.</value>
+  </data>
+  <data name="BoundedContextError.InvalidRequestedAt" xml:space="preserve">
+    <value>La fecha solicitada no puede estar en el pasado.</value>
+  </data>
+  <data name="BoundedContextError.InvalidEmail" xml:space="preserve">
+    <value>La dirección de correo electrónico no es válida.</value>
+  </data>
+  <data name="BoundedContextError.InvalidPhone" xml:space="preserve">
+    <value>El número de teléfono no es válido.</value>
+  </data>
+  <data name="BoundedContextError.OperationCancelled" xml:space="preserve">
+    <value>La operación fue cancelada.</value>
+  </data>
+  <data name="BoundedContextError.DatabaseError" xml:space="preserve">
+    <value>Ocurrió un error de base de datos.</value>
+  </data>
+  <data name="BoundedContextError.InternalServerError" xml:space="preserve">
+    <value>Ocurrió un error interno inesperado.</value>
+  </data>
+</root>

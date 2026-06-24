@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="GenericError" xml:space="preserve">
+    <value>An error occurred.</value>
+  </data>
+  <data name="OperationCancelled" xml:space="preserve">
+    <value>The operation was cancelled.</value>
+  </data>
+
+  <!-- BoundedContext errors — add one entry per BoundedContextError value -->
+  <data name="BoundedContextError.AggregateNotFound" xml:space="preserve">
+    <value>Aggregate not found.</value>
+  </data>
+  <data name="BoundedContextError.DuplicateName" xml:space="preserve">
+    <value>An aggregate with that name already exists.</value>
+  </data>
+  <data name="BoundedContextError.DuplicateCombo" xml:space="preserve">
+    <value>An aggregate with that combination already exists.</value>
+  </data>
+  <data name="BoundedContextError.InvalidQuantity" xml:space="preserve">
+    <value>Quantity must be greater than zero.</value>
+  </data>
+  <data name="BoundedContextError.InvalidFlag" xml:space="preserve">
+    <value>Flag must be 0 or 1.</value>
+  </data>
+  <data name="BoundedContextError.InvalidCategory" xml:space="preserve">
+    <value>Invalid category value.</value>
+  </data>
+  <data name="BoundedContextError.SingleDefaultViolation" xml:space="preserve">
+    <value>A default aggregate already exists.</value>
+  </data>
+  <data name="BoundedContextError.LimitExceeded" xml:space="preserve">
+    <value>The fixed limit has been exceeded.</value>
+  </data>
+  <data name="BoundedContextError.ActiveLimitExceeded" xml:space="preserve">
+    <value>The maximum number of active aggregates has been reached.</value>
+  </data>
+  <data name="BoundedContextError.InvalidRequestedAt" xml:space="preserve">
+    <value>The requested date cannot be in the past.</value>
+  </data>
+  <data name="BoundedContextError.InvalidEmail" xml:space="preserve">
+    <value>The email address is not valid.</value>
+  </data>
+  <data name="BoundedContextError.InvalidPhone" xml:space="preserve">
+    <value>The phone number is not valid.</value>
+  </data>
+  <data name="BoundedContextError.OperationCancelled" xml:space="preserve">
+    <value>The operation was cancelled.</value>
+  </data>
+  <data name="BoundedContextError.DatabaseError" xml:space="preserve">
+    <value>A database error occurred.</value>
+  </data>
+  <data name="BoundedContextError.InternalServerError" xml:space="preserve">
+    <value>An unexpected internal error occurred.</value>
+  </data>
+</root>
