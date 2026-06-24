@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="GenericError" xml:space="preserve">
+    <value>Ocurrió un error.</value>
+  </data>
+  <data name="OperationCancelled" xml:space="preserve">
+    <value>La operación fue cancelada.</value>
+  </data>
+  <data name="AgencyError.AgentNotFound" xml:space="preserve">
+    <value>Agente no encontrado.</value>
+  </data>
+  <data name="AgencyError.DuplicateAgentContact" xml:space="preserve">
+    <value>Ya existe un contacto de agente con el mismo nombre, apellido, empresa y país.</value>
+  </data>
+  <data name="AgencyError.InvalidEmailAddress" xml:space="preserve">
+    <value>La dirección de correo electrónico proporcionada no es válida.</value>
+  </data>
+  <data name="AgencyError.InvalidPhoneNumber" xml:space="preserve">
+    <value>El número de teléfono proporcionado no es válido.</value>
+  </data>
+  <data name="AgencyError.PhoneLimitExceeded" xml:space="preserve">
+    <value>El número de teléfono ya fue utilizado por 3 agentes en la misma empresa.</value>
+  </data>
+  <data name="AgencyError.ActiveAgentLimitExceeded" xml:space="preserve">
+    <value>Se alcanzó el número máximo de agentes activos para esta empresa y país.</value>
+  </data>
+  <data name="AgencyError.OperationCancelled" xml:space="preserve">
+    <value>La operación de agencia fue cancelada.</value>
+  </data>
+  <data name="AgencyError.DatabaseError" xml:space="preserve">
+    <value>Ocurrió un error de base de datos durante la operación de agencia.</value>
+  </data>
+  <data name="AgencyError.InternalServerError" xml:space="preserve">
+    <value>Ocurrió un error interno inesperado en Agency.</value>
+  </data>
+</root>
