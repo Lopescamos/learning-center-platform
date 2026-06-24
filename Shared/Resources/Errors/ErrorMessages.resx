@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="RentalOrderNotFound" xml:space="preserve">
+    <value>Rental order not found.</value>
+  </data>
+  <data name="DuplicateCustomerAndVehicle" xml:space="preserve">
+    <value>A rental order with the same customer and vehicle already exists.</value>
+  </data>
+  <data name="InvalidAmount" xml:space="preserve">
+    <value>Amount must be greater than zero.</value>
+  </data>
+  <data name="InvalidRequestedAt" xml:space="preserve">
+    <value>The requested date cannot be in the past.</value>
+  </data>
+  <data name="DuplicatePlateForDifferentVehicle" xml:space="preserve">
+    <value>The plate is already assigned to a different vehicle type.</value>
+  </data>
+  <data name="OperationCancelled" xml:space="preserve">
+    <value>The operation was cancelled.</value>
+  </data>
+  <data name="DatabaseError" xml:space="preserve">
+    <value>A database error occurred.</value>
+  </data>
+  <data name="InternalServerError" xml:space="preserve">
+    <value>An internal server error occurred.</value>
+  </data>
+</root>

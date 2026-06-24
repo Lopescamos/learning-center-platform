@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="RentalOrderCreatedSuccessfully" xml:space="preserve">
+    <value>Orden de alquiler creada exitosamente.</value>
+  </data>
+</root>
